@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-  I develop end-to-end data solutions that turn complex, high-dimensional datasets into <strong>actionable clinical and business intelligence</strong>. My work combines statistical rigor, predictive Machine Learning, and privacy-first local AI (RAG) with interactive web applications to empower evidence-based decision-making.
+  I develop end-to-end data solutions that turn complex, high-dimensional datasets into <strong>actionable clinical and business intelligence</strong>. My work combines statistical, predictive Machine Learning, and privacy-first local AI (RAG) with interactive web applications to empower evidence-based decision-making.
 </p>
 
 <p align="left">
