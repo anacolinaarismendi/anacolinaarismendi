@@ -1,7 +1,7 @@
 # Hi, I'm Ana 👋
 
 <p align="left">
-  <strong>📊Junior Data Analyst & Data Scientist | Healthcare & Pharma | Machine Learning</strong>
+  <strong>📊Data Analyst | Healthcare & Pharma | Machine Learning Basic</strong>
 </p>
 
 <p align="left">
